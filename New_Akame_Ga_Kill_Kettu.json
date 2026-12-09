@@ -1,0 +1,133 @@
+{
+  "spec": 2,
+  "name": "New Akame Ga Kill! (Kettu)",
+  "description": "Kettu color adaptation inspired by ShadowDevilsAvenged's New Akame Ga Kill! theme. Dark charcoal surfaces with crimson and rose accents.",
+  "authors": [
+    {
+      "name": "ChatGPT",
+      "id": "0"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#171318",
+      "#F7F1F3"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#21191F",
+      "#EFE5E9"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#291D25",
+      "#E8DCE1"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#100D11",
+      "#E2D5DB"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#171318",
+      "#F7F1F3"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#21191F",
+      "#EFE5E9"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#F46789",
+      "#9F2446"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#F46789",
+      "#9F2446"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#612638",
+      "#F4C9D6"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#3A202B",
+      "#EBDCE2"
+    ],
+    "TEXT_NORMAL": [
+      "#F5EAF0",
+      "#241820"
+    ],
+    "TEXT_MUTED": [
+      "#B9A8B1",
+      "#75616B"
+    ],
+    "HEADER_PRIMARY": [
+      "#FFF4F7",
+      "#241820"
+    ],
+    "HEADER_SECONDARY": [
+      "#D9C5CE",
+      "#66515B"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#E8D5DE",
+      "#5C3A49"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#F46789",
+      "#A52C50"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#FF7898",
+      "#7F1838"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#765B67",
+      "#BBAAB2"
+    ],
+    "BRAND_500": [
+      "#F46789",
+      "#C93B61"
+    ],
+    "BRAND_560": [
+      "#D94A70",
+      "#A82B4F"
+    ],
+    "BRAND_600": [
+      "#B83258",
+      "#8F1F40"
+    ],
+    "BRAND_700": [
+      "#76223D",
+      "#64172F"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#B9A8B1",
+      "#75616B"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#291D25",
+      "#E8DCE1"
+    ],
+    "CHAT_BACKGROUND": [
+      "#171318",
+      "#F7F1F3"
+    ],
+    "CHAT_BORDER": [
+      "#3A2832",
+      "#D9C8D0"
+    ],
+    "INPUT_BACKGROUND": [
+      "#291D25",
+      "#E8DCE1"
+    ],
+    "INPUT_PLACEHOLDER_TEXT": [
+      "#B9A8B1",
+      "#75616B"
+    ],
+    "RED_400": [
+      "#F46789",
+      "#C93B61"
+    ],
+    "RED_500": [
+      "#D94A70",
+      "#A82B4F"
+    ]
+  }
+}
