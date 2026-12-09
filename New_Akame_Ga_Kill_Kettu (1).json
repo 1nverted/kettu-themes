@@ -1,0 +1,168 @@
+{
+  "spec": 2,
+  "name": "New Akame Ga Kill! (Kettu)",
+  "description": "Dark Akame Ga Kill adaptation with the original theme background image, crimson-pink accents, and translucent chat background.",
+  "authors": [
+    {
+      "name": "ChatGPT",
+      "id": "0"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#171318",
+      "#F7F1F3",
+      "#171318"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#21191F",
+      "#EFE5E9",
+      "#21191F"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#291D25",
+      "#E8DCE1",
+      "#291D25"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#100D11",
+      "#E2D5DB",
+      "#100D11"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#171318",
+      "#F7F1F3",
+      "#171318"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#21191F",
+      "#EFE5E9",
+      "#21191F"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#F46789",
+      "#9F2446",
+      "#F46789"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#F46789",
+      "#9F2446",
+      "#F46789"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#612638",
+      "#F4C9D6",
+      "#612638"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#3A202B",
+      "#EBDCE2",
+      "#3A202B"
+    ],
+    "TEXT_NORMAL": [
+      "#F5EAF0",
+      "#241820",
+      "#F5EAF0"
+    ],
+    "TEXT_MUTED": [
+      "#B9A8B1",
+      "#75616B",
+      "#B9A8B1"
+    ],
+    "HEADER_PRIMARY": [
+      "#FFF4F7",
+      "#241820",
+      "#FFF4F7"
+    ],
+    "HEADER_SECONDARY": [
+      "#D9C5CE",
+      "#66515B",
+      "#D9C5CE"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#E8D5DE",
+      "#5C3A49",
+      "#E8D5DE"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#F46789",
+      "#A52C50",
+      "#F46789"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#FF7898",
+      "#7F1838",
+      "#FF7898"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#765B67",
+      "#BBAAB2",
+      "#765B67"
+    ],
+    "BRAND_500": [
+      "#F46789",
+      "#C93B61",
+      "#F46789"
+    ],
+    "BRAND_560": [
+      "#D94A70",
+      "#A82B4F",
+      "#D94A70"
+    ],
+    "BRAND_600": [
+      "#B83258",
+      "#8F1F40",
+      "#B83258"
+    ],
+    "BRAND_700": [
+      "#76223D",
+      "#64172F",
+      "#76223D"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#B9A8B1",
+      "#75616B",
+      "#B9A8B1"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#291D25",
+      "#E8DCE1",
+      "#291D25"
+    ],
+    "CHAT_BACKGROUND": [
+      "#171318",
+      "#F7F1F3",
+      "#171318"
+    ],
+    "CHAT_BORDER": [
+      "#3A2832",
+      "#D9C8D0",
+      "#3A2832"
+    ],
+    "INPUT_BACKGROUND": [
+      "#291D25",
+      "#E8DCE1",
+      "#291D25"
+    ],
+    "INPUT_PLACEHOLDER_TEXT": [
+      "#B9A8B1",
+      "#75616B",
+      "#B9A8B1"
+    ],
+    "RED_400": [
+      "#F46789",
+      "#C93B61",
+      "#F46789"
+    ],
+    "RED_500": [
+      "#D94A70",
+      "#A82B4F",
+      "#D94A70"
+    ]
+  },
+  "background": {
+    "blur": 0.15,
+    "url": "https://mfiles.alphacoders.com/717/717964.jpg",
+    "alpha": 0.42
+  }
+}
